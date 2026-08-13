@@ -1,0 +1,11 @@
+title: NexusDesk
+description: Enterprise B2B SaaS customer support intelligence — RAG-powered LangGraph agent with escalation triage for engineering-team audiences
+author: ashishpatel26
+language: python
+framework: langgraph
+tags: [customer-support, enterprise, b2b-saas, rag, langgraph, faiss, escalation, api-platform]
+industry: enterprise-software
+difficulty: advanced
+llm: gpt-4o-mini
+entrypoint: agent.py
+requirements: requirements.txt
